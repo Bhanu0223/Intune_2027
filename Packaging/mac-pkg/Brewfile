@@ -1,0 +1,28 @@
+# Starter Brewfile for macOS
+# Install all items with: brew bundle install
+
+# Tap repositories
+tap "homebrew/bundle"
+
+# Essential CLI Tools & Developer Utilities (Formulae)
+brew "git"
+brew "gh"
+brew "wget"
+brew "curl"
+brew "jq"
+brew "tree"
+brew "htop"
+brew "ripgrep"
+brew "fzf"
+brew "tmux"
+brew "python@3.13"
+brew "node"
+
+# Essential Desktop Apps (Casks)
+cask "iterm2"
+cask "visual-studio-code"
+cask "google-chrome"
+cask "raycast"
+cask "rectangle"
+cask "appcleaner"
+cask "the-unarchiver"

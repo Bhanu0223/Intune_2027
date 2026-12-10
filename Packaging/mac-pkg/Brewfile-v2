@@ -1,0 +1,66 @@
+# Comprehensive Multi-Workflow Brewfile for macOS
+# Usage:
+#   1. Comment out (#) any packages or sections you don't need.
+#   2. Run `brew bundle install` in the same directory as this file.
+
+# ==============================================================================
+# 1. CORE CLI UTILITIES & SYSTEM TOOLS
+# ==============================================================================
+brew "git"
+brew "gh"                # GitHub CLI
+brew "curl"
+brew "wget"
+brew "jq"                # Command-line JSON processor
+brew "yq"                # Command-line YAML processor
+brew "ripgrep"           # Fast text search (rg)
+brew "fd"                # Fast alternative to 'find'
+brew "fzf"               # Fuzzy finder
+brew "tree"              # Directory tree viewer
+brew "htop"              # Interactive process viewer
+brew "tmux"              # Terminal multiplexer
+brew "zoxide"            # Smarter cd command
+
+# ==============================================================================
+# 2. WEB DEVELOPMENT & DATABASES
+# ==============================================================================
+brew "node"
+brew "pnpm"
+brew "nvm"
+brew "postgresql@16"
+brew "redis"
+brew "sqlite"
+
+# Web Dev & API Casks
+cask "visual-studio-code"
+cask "cursor"
+cask "docker"
+cask "postman"
+cask "tableplus"         # GUI for relational databases
+
+# ==============================================================================
+# 3. DATA SCIENCE & MACHINE LEARNING
+# ==============================================================================
+brew "python@3.13"
+brew "uv"                # Ultra-fast Python package and project manager
+brew "ruff"              # Fast Python linter and formatter
+brew "duckdb"            # In-process analytical SQL database
+brew "cmake"
+
+# Data Science Casks
+cask "miniconda"
+
+# ==============================================================================
+# 4. DAILY PRODUCTIVITY & MACOS ESSENTIALS
+# ==============================================================================
+cask "iterm2"            # Modern terminal emulator
+cask "raycast"           # Spotlight replacement and launcher
+cask "rectangle"         # Window snapping and management
+cask "google-chrome"
+cask "arc"
+cask "notion"
+cask "obsidian"
+cask "slack"
+cask "bitwarden"         # Password manager
+cask "appcleaner"        # Thoroughly uninstall macOS apps
+cask "the-unarchiver"    # Extract ZIP, RAR, 7z, and other archives
+cask "stats"             # macOS system monitor in the menu bar
